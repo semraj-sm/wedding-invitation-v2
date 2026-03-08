@@ -6,6 +6,7 @@ import Snow from './components/Snow'
 import Hero from './components/Hero'
 import Countdown from './components/Countdown'
 import Couple from './components/Couple'
+import KuralQuote from './components/KuralQuote'
 import Events from './components/Events'
 import Footer from './components/Footer'
 
@@ -33,6 +34,7 @@ export default function App() {
               <Hero />
               <Countdown />
               <Couple />
+              <KuralQuote />
               <Events />
               <Footer />
             </main>

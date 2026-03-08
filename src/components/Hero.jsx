@@ -13,6 +13,30 @@ export default function Hero() {
       {/* Decorative top border */}
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-gold-500 to-transparent" />
 
+      {/* Mango Leaf Toranam (Tamil cultural garland) */}
+      <motion.div
+        className="absolute top-0 inset-x-0 flex justify-center pointer-events-none z-10"
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.5, duration: 1 }}
+      >
+        <svg viewBox="0 0 600 70" className="w-full max-w-2xl opacity-70" fill="none">
+          {/* Hanging string */}
+          <path d="M0,5 Q150,35 300,10 Q450,35 600,5" stroke="#d4a843" strokeWidth="1.2" fill="none" opacity="0.6"/>
+          {/* Mango leaves */}
+          {[30,80,130,180,230,280,330,380,430,480,530,570].map((x, i) => (
+            <g key={i} transform={`translate(${x}, ${i % 2 === 0 ? 8 : 14})`}>
+              <ellipse cx="0" cy="8" rx="6" ry="11" fill={i % 3 === 0 ? '#2a5c35' : i % 3 === 1 ? '#3a7a45' : '#1e4528'} opacity="0.85"/>
+              <line x1="0" y1="2" x2="0" y2="16" stroke="#d4a843" strokeWidth="0.5" opacity="0.6"/>
+            </g>
+          ))}
+          {/* Gold dots on string */}
+          {[60,120,180,240,300,360,420,480,540].map((x, i) => (
+            <circle key={i} cx={x} cy={i % 2 === 0 ? 20 : 27} r="3" fill="#d4a843" opacity="0.7"/>
+          ))}
+        </svg>
+      </motion.div>
+
       {/* Background ornamental circles */}
       <div
         className="absolute inset-0 pointer-events-none"
@@ -56,25 +80,41 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ duration: 1 }}
       >
-        {/* Top label */}
+        {/* Vanakkam greeting */}
         <motion.p
-          className="font-sans text-gold-500 text-xs tracking-[0.4em] uppercase mb-8"
+          className="font-tamil text-gold-400 text-3xl md:text-4xl mb-1"
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3, duration: 0.8 }}
+        >
+          வணக்கம்
+        </motion.p>
+        <motion.p
+          className="font-sans text-gold-500 text-xs tracking-[0.4em] uppercase mb-8"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.5, duration: 0.8 }}
         >
           ✦ Together Forever ✦
         </motion.p>
 
         {/* Groom name */}
         <motion.h1
-          className="font-serif text-ivory text-5xl md:text-7xl lg:text-8xl font-light tracking-wide leading-none mb-3"
+          className="font-serif text-ivory text-5xl md:text-7xl lg:text-8xl font-light tracking-wide leading-none mb-1"
           initial={{ opacity: 0, x: -40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.5, duration: 1 }}
         >
           S. Sam Raj
         </motion.h1>
+        <motion.p
+          className="font-tamil text-gold-400/70 text-lg md:text-xl mb-2 tracking-wider"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.7, duration: 0.8 }}
+        >
+          சாம் ராஜ்
+        </motion.p>
 
         {/* Ampersand */}
         <motion.div
@@ -90,13 +130,21 @@ export default function Hero() {
 
         {/* Bride name */}
         <motion.h1
-          className="font-serif text-ivory text-5xl md:text-7xl lg:text-8xl font-light tracking-wide leading-none mb-8"
+          className="font-serif text-ivory text-5xl md:text-7xl lg:text-8xl font-light tracking-wide leading-none mb-1"
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 1.0, duration: 1 }}
         >
           P. Abisha Jenet
         </motion.h1>
+        <motion.p
+          className="font-tamil text-gold-400/70 text-lg md:text-xl mb-8 tracking-wider"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.15, duration: 0.8 }}
+        >
+          அபிஷா ஜெனட்
+        </motion.p>
 
         {/* Tagline */}
         <motion.p

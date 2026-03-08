@@ -28,6 +28,7 @@ export default {
         serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
         script: ['"Great Vibes"', 'cursive'],
         sans: ['"Lato"', 'sans-serif'],
+        tamil: ['"Noto Sans Tamil"', 'sans-serif'],
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',

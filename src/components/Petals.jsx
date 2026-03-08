@@ -11,9 +11,9 @@ export default function Petals() {
       height: `${12 + Math.random() * 10}px`,
       animationDuration: `${7 + Math.random() * 8}s`,
       animationDelay: `${Math.random() * 10}s`,
-      type: i % 3 === 0 ? 'ivory' : i % 3 === 1 ? 'gold' : 'burgundy',
+      type: i % 4 === 0 ? 'ivory' : i % 4 === 1 ? 'gold' : i % 4 === 2 ? 'burgundy' : 'jasmine',
       rotate: Math.random() > 0.5 ? 'petalFall' : 'petalFallLeft',
-      borderRadius: i % 2 === 0 ? '50% 0 50% 0' : '0 50% 0 50%',
+      borderRadius: i % 4 === 3 ? '50%' : i % 2 === 0 ? '50% 0 50% 0' : '0 50% 0 50%',
     }))
   }, [])
 
@@ -21,6 +21,7 @@ export default function Petals() {
     gold: 'linear-gradient(135deg, #e8c56a, #d4a843)',
     ivory: 'linear-gradient(135deg, #f8f3e8, #e0d4b8)',
     burgundy: 'linear-gradient(135deg, #8b2438, #6b1a2e)',
+    jasmine: 'radial-gradient(circle, #ffffff 0%, #f0ece0 100%)',
   }
 
   return (
