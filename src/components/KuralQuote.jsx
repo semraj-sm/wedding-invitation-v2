@@ -38,13 +38,13 @@ export default function KuralQuote() {
 
         {/* Tamil Kural text — Kural 1122 (Kamathuppal — Love) */}
         <motion.div
-          className="flex justify-center mb-3"
+          className="flex justify-center mb-3 px-4"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-          <p className="font-tamil text-ivory text-2xl md:text-3xl leading-loose text-left">
+          <p className="font-tamil text-ivory text-lg md:text-3xl leading-relaxed md:leading-loose text-left">
             உடம்பொ டுயிரிடை என்னமற் றன்ன
             <br />
             மடந்தையொ டெம்மிடை நட்பு

@@ -163,7 +163,7 @@ export default function Events() {
             day="Sunday"
             time="6:00 PM"
             venue="NVS Kamarajar Mahal"
-            address="TNP, Puliyangkudi — 627855"
+            address="TNP, Puliyangudi — 627855"
             mapUrl="https://maps.app.goo.gl/mSm3c9r1XMkvY9w8A?g_st=ic"
             delay={0.2}
           />
@@ -198,7 +198,7 @@ export default function Events() {
             day="Monday"
             time="9:00 AM"
             venue="Holy Redeemer's Church (RC)"
-            address="TNP, Puliyangkudi — 627855"
+            address="TNP, Puliyangudi — 627855"
             mapUrl="https://maps.app.goo.gl/veKRcnEZUcArb3c67?g_st=ic"
             delay={0.35}
           />

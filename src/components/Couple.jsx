@@ -1,6 +1,9 @@
 import { motion } from 'framer-motion'
 
 function PersonCard({ name, role, org, side, delay }) {
+  const isGroom = name.includes('Sam')
+  const initials = isGroom ? ['S', 'R'] : ['A', 'J']
+  
   return (
     <motion.div
       className="glass-card rounded-2xl p-8 md:p-10 flex flex-col items-center text-center flex-1 max-w-sm"
@@ -10,9 +13,9 @@ function PersonCard({ name, role, org, side, delay }) {
       transition={{ delay, duration: 0.8, ease: [0.25, 0.1, 0.25, 1] }}
       whileHover={{ y: -6, boxShadow: '0 20px 60px rgba(0,0,0,0.5), 0 0 40px rgba(212,168,67,0.15)' }}
     >
-      {/* Avatar circle */}
+      {/* Monogram Avatar */}
       <motion.div
-        className="w-24 h-24 md:w-32 md:h-32 rounded-full mb-6 flex items-center justify-center relative"
+        className="w-28 h-28 md:w-36 md:h-36 rounded-full mb-6 flex items-center justify-center relative"
         style={{
           background: 'linear-gradient(135deg, #4a1a25, #8b2438)',
           border: '2px solid rgba(212,168,67,0.5)',
@@ -21,9 +24,29 @@ function PersonCard({ name, role, org, side, delay }) {
         animate={{ boxShadow: ['0 0 20px rgba(212,168,67,0.15)', '0 0 40px rgba(212,168,67,0.35)', '0 0 20px rgba(212,168,67,0.15)'] }}
         transition={{ duration: 3, repeat: Infinity }}
       >
-        <span className="font-script text-gold-300 text-4xl md:text-5xl">
-          {name.charAt(0)}
-        </span>
+        {/* Dual initials monogram */}
+        <div className="flex items-center justify-center gap-0.5">
+          <span 
+            className="font-script text-4xl md:text-5xl uppercase"
+            style={{ 
+              color: '#d4a843',
+              textShadow: '0 2px 8px rgba(0,0,0,0.3)',
+              textTransform: 'uppercase'
+            }}
+          >
+            {initials[0]}
+          </span>
+          <span 
+            className="font-script text-4xl md:text-5xl uppercase"
+            style={{ 
+              color: '#f8f3e8',
+              textShadow: '0 2px 8px rgba(0,0,0,0.3)',
+              textTransform: 'uppercase'
+            }}
+          >
+            {initials[1]}
+          </span>
+        </div>
         {/* Ring orbit */}
         <div
           className="absolute inset-0 rounded-full border border-gold-500/20"

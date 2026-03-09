@@ -96,7 +96,7 @@ export default function Footer() {
             Wedding &nbsp;·&nbsp; 6th April 2026 &nbsp;·&nbsp; Monday &nbsp;·&nbsp; 9:00 AM
           </p>
           <p className="font-sans text-ivory/30 text-xs tracking-widest uppercase">
-            Puliyangkudi — 627855
+            Puliyangudi — 627855
           </p>
         </motion.div>
 

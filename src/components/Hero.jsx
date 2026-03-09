@@ -171,7 +171,7 @@ export default function Hero() {
             }}
           >
             <p className="font-sans text-gold-300 text-sm md:text-base tracking-widest uppercase">
-              5th & 6th April 2026 ✦ Puliyangkudi
+              5th & 6th April 2026 ✦ Puliyangudi
             </p>
           </div>
         </motion.div>
